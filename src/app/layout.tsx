@@ -189,7 +189,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link
-          href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Inter:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:ital@1&display=swap"
           rel="stylesheet"
         />
         <script
@@ -199,19 +199,6 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       </head>
      <body className="bg-white text-charcoal antialiased" style={{ fontFamily: "'Cairo', sans-serif" }}>
         {children}
-       <footer className="text-center py-4 text-sm text-gray-500 border-t border-gray-100">
-  <p>
-    تصميم وتطوير بواسطة{" "}
-    <a
-      href="https://abdo-oraby.myftp.org"
-      target="_blank"
-      rel="noopener noreferrer"
-      className="text-charcoal hover:underline font-medium"
-    >
-      Abdo Oraby
-    </a>
-  </p>
-</footer>
       </body>
     </html>
   );

@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { Phone, Mail, MapPin, Clock, MessageCircle } from "lucide-react";
 import { COMPANY, NAV_ITEMS } from "@/lib/constants";
+import DevCredit from "@/components/DevCredit";
 
 function FacebookIcon({ className }: { className?: string }) {
   return (
@@ -132,6 +133,9 @@ export default function Footer() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-gray-500">
           <p>© {new Date().getFullYear()} Asmaa Design Kitchen. جميع الحقوق محفوظة.</p>
           <p>تصميم وتطوير بأحدث التقنيات 🇪🇬</p>
+        </div>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
+          <DevCredit />
         </div>
       </div>
     </footer>
